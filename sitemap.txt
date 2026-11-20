@@ -1,1 +1,1 @@
-https://hunzohk-droid.github.io/maplepay/
+https://maplepay.hunzo-hk.workers.dev/
