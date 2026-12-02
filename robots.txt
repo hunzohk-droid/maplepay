@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://maplepay.hunzo-hk.workers.dev/sitemap.xml
+Sitemap: https://hunzabox.com/sitemap.xml

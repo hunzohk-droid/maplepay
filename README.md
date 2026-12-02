@@ -2,7 +2,7 @@
 
 A free, browser-based British Columbia take-home-pay estimator. Maintained by the MaplePay project; the source and change history are public in this repository. Report problems using GitHub Issues, without posting private payroll information.
 
-Live calculator: https://hunzohk-droid.github.io/maplepay/
+Live calculator: https://hunzabox.com/maplepay/
 
 ## Calculation checks
 
